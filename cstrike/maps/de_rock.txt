@@ -1,0 +1,17 @@
+THE ROCK - Bomb/Defuse
+
+Map & Textures by Ben Thorpe (JSOW)
+ (get_ben_t@hotmail.com)
+and Matthew O'Gorman (SLAM-ER)
+ (slam-er@xtra.co.nz)
+
+CTs:  Prevent the missiles being 
+launched and/or eliminate the 
+terrorist marines.
+
+Ts:  You know you will never see 
+the money you asked for so you must 
+launch a missile to make them pay 
+(with their lives)!  
+ 
+(Press Fire to Continue)

@@ -1,0 +1,14 @@
+//overview description file for cs_shogun.bsp
+
+global
+{
+	ZOOM	1.81
+	ORIGIN	-1592	   332     554
+	ROTATED 0
+}
+
+layer
+{
+	IMAGE	"overviews/cs_shogun.tga"
+	HEIGHT	-45 
+} 

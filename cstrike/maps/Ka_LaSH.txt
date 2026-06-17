@@ -1,0 +1,16 @@
+==|:::> KaLaSH <:::|=
+____________________________________
+Mapping:
+KaLaSH
+Textures:
+de_aztec (cz)
+_____________________________________
+Counter-Terrorists:
+Kill all Terrorists
+Terrosrists:
+Kill all Counter-Terrorists
+
+Have fun! =|(0_0)>
+_____________________________________
+
+(Press FIRE to continue)

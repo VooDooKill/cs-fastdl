@@ -1,0 +1,22 @@
+Bridge Control - Bomb/Defuse
+by [Hijack]MoCo (moco2k@gmx.net)
+www.moco2k.de / www.hijackcrew.de
+
+Counter-Terrorists: An unknown terrorist
+group is on it's way to destroy one of 
+the big supply bridges in this area.
+Prevent Terrorists from bombing 
+one of this bridges. 
+Team members must defuse any bombs 
+that threaten targeted areas.
+
+Terrorists: The Terrorist carrying the
+C4 must destroy one of the supply
+bridges in this area.
+
+Other Notes: There are 2 targets 
+in the mission. The map contains
+2 driveable vehicles and it 
+supports up to 20 players at all.
+
+(Press FIRE to continue)

@@ -1,0 +1,14 @@
+// overview description file for de_vine.bsp
+
+global 
+{
+	ZOOM	1.55
+	ORIGIN	1084 	1484	-464
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/de_vine.tga"
+	HEIGHT	-464
+}

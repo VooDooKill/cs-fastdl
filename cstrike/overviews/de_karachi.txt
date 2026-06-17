@@ -1,0 +1,14 @@
+// overview description file for de_karachi.bsp
+
+global 
+{
+	ZOOM	1.62
+	ORIGIN	48.63	-676.25	  -180.00
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/de_karachi.bmp"
+	HEIGHT	-180.00
+}

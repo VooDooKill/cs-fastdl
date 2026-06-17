@@ -1,0 +1,14 @@
+gfx/env/dustyup.tga
+gfx/env/dustydn.tga
+gfx/env/dustylf.tga
+gfx/env/dustyrt.tga
+gfx/env/dustyft.tga
+gfx/env/dustybk.tga
+maps/de_karachi.res
+maps/de_karachi.txt
+sound/ambience/song01.wav
+sound/ambience/muslim.wav
+sound/ambience/city1.wav
+sound/ambience/radio.wav
+overviews/de_karachi.bmp
+overviews/de_karachi.txt

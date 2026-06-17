@@ -1,0 +1,16 @@
+//overview description file for cs_ciudad.bsp 
+
+global
+{
+	ZOOM	1.67 
+	ORIGIN  -744	-526	-380 
+	ROTATED 1
+}
+
+layer
+{
+	IMAGE	"overviews/cs_ciudad.tga" 
+	HEIGHT	-982
+} 
+	
+

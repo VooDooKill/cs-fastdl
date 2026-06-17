@@ -1,0 +1,14 @@
+//overview description file dor DE_Rock  by SLAM-ER
+
+global 
+{
+	ZOOM	2.11
+	ORIGIN	307.19 	-21.69	-409
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/de_rock.bmp"
+	HEIGHT	-409
+}

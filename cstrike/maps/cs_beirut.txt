@@ -1,0 +1,33 @@
+Beirut     (build 58)
+by Bluestrike McQueen
+
+
+Briefing:
+
+A terrorist organization kidnapped some people in an
+unspecified arabian country and keep them somewhere.
+We think this is an political action.
+
+Intelligence found the hostage location, youre mission is to 
+rescue the hostages by any means nessesary and evacuate them.
+
+Stand by for insertation.
+
+Note's:
+There 3 hostage rescue zones (marked with a decal)
+The hosatge zones are the 'way of the map'
+Terrorists have strategical advantage.
+
+fps:
+r-speeds (w_polly) are very good considered the large area
+Overall is 400 some places may be over 700 when facing sertain 
+directions but playtests showd those location's aren't used
+to play a lot. 
+
+---------------------------------------------------------------------
+Credits: 
+Map made by bluestrike.
+Used textures or modified textures from:
+MacMan (dust/cobble/aztec textures not sure of that last one)
+DigiChaos (italy textures)
+And some texture by myself :)
